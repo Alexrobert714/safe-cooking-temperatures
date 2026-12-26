@@ -1,0 +1,106 @@
+[
+  {
+    "food": "beef, veal and lamb: steaks, roasts, chops",
+    "match": [
+      "beef",
+      "steak",
+      "veal",
+      "lamb",
+      "roast",
+      "chop"
+    ],
+    "min_f": 145,
+    "min_c": 63,
+    "rest_minutes": 3
+  },
+  {
+    "food": "ground beef, veal and lamb",
+    "match": [
+      "ground beef",
+      "mince",
+      "burger",
+      "ground lamb",
+      "ground veal"
+    ],
+    "min_f": 160,
+    "min_c": 71,
+    "rest_minutes": 0
+  },
+  {
+    "food": "chicken and turkey: whole or pieces",
+    "match": [
+      "chicken",
+      "turkey",
+      "poultry",
+      "wings",
+      "thighs",
+      "breast"
+    ],
+    "min_f": 165,
+    "min_c": 74,
+    "rest_minutes": 0
+  },
+  {
+    "food": "ground chicken and turkey",
+    "match": [
+      "ground chicken",
+      "ground turkey"
+    ],
+    "min_f": 165,
+    "min_c": 74,
+    "rest_minutes": 0
+  },
+  {
+    "food": "stuffing cooked in poultry",
+    "match": [
+      "stuffing"
+    ],
+    "min_f": 165,
+    "min_c": 74,
+    "rest_minutes": 0
+  },
+  {
+    "food": "egg dishes",
+    "match": [
+      "egg",
+      "frittata",
+      "quiche"
+    ],
+    "min_f": 160,
+    "min_c": 71,
+    "rest_minutes": 0
+  },
+  {
+    "food": "casseroles",
+    "match": [
+      "casserole"
+    ],
+    "min_f": 165,
+    "min_c": 74,
+    "rest_minutes": 0
+  },
+  {
+    "food": "leftovers, reheated",
+    "match": [
+      "leftover",
+      "leftovers",
+      "reheat"
+    ],
+    "min_f": 165,
+    "min_c": 74,
+    "rest_minutes": 0
+  },
+  {
+    "food": "fish with fins",
+    "match": [
+      "fish",
+      "salmon",
+      "cod",
+      "tuna",
+      "tilapia"
+    ],
+    "min_f": 145,
+    "min_c": 63,
+    "rest_minutes": 0
+  }
+]
